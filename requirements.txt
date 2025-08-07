@@ -1,0 +1,10 @@
+flask 
+flask-cors
+langchain
+langchain-groq
+chromadb
+python-dotenv
+gdown
+langchain-community
+langchain-huggingface
+langchain-chroma
